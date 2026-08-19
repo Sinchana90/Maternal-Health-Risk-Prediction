@@ -1,0 +1,21 @@
+# Maternal Health Risk Prediction System
+# Requirements file
+# Install with: pip install -r requirements.txt
+
+# Web framework
+Flask==3.1.2
+Werkzeug==3.1.5
+
+# PDF generation
+reportlab==4.4.10
+
+# Machine learning
+scikit-learn==1.8.0
+numpy==2.4.2
+pandas==3.0.1
+
+# Visualization (used in Main.py for model evaluation plots)
+matplotlib==3.10.8
+
+# Standard library modules (no install needed):
+#   sqlite3, pickle, smtplib, os, io, datetime, warnings, email.mime.text
